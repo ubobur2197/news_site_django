@@ -1,0 +1,25 @@
+# Python cache va temporary fayllar
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+ENV/
+env/
+
+# Django specific
+*.sqlite3
+db.sqlite3
+*.log
+/staticfiles/
+media/
+
+# IDE va editor fayllari
+.vscode/
+.idea/
+
+# OS fayllari
+.DS_Store
+Thumbs.db

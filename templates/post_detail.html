@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ post.title }} | News {% endblock %}
+
+{% block content %}
+
+  <!-- Post Header -->
+  <div class="post-header text-center">
+    <div class="container">
+      <span class="badge bg-{{ post.category.color }} mb-3">{{ post.category.name }}</span>
+      <h1 class="display-5 fw-bold">{{ post.title }}</h1>
+      <p class="text-muted">
+        <i class="fas fa-calendar"></i> {{ post.created_at|date:"d M, Y" }}
+      </p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <article class="post-content">
+
+          {% if post.image %}
+            <div class="text-center mb-4">
+              <img src="{{ post.post_image.url }}" alt="{{ post.title }}" class="img-fluid rounded shadow" style="max-height: 450px; object-fit: cover;">
+            </div>
+          {% endif %}
+
+          <!-- Description -->
+          <div class="bg-light p-4 rounded">
+            {{ post.description|linebreaks }}
+          </div>
+
+          <!-- Back Button -->
+          <div class="mt-4">
+            <a href="{% url 'index' %}" class="btn btn-outline-primary">
+              <i class="fas fa-arrow-left"></i> Bosh sahifaga qaytish
+            </a>
+          </div>
+
+        </article>
+      </div>
+    </div>
+  </div>
+
+{% endblock %}

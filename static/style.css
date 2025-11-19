@@ -1,0 +1,238 @@
+/* ====================================
+   UZNews - Umumiy Style (index + post_detail)
+   ==================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 0.75rem 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: #fff !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.9) !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #fff !important;
+}
+
+/* Post Header (post_detail) */
+.post-header {
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), 
+                url('https://source.unsplash.com/random/1600x600/?uzbekistan,government') center/cover no-repeat;
+    color: white;
+    padding: 5rem 0 3rem;
+    margin-bottom: 2rem;
+    border-bottom: 4px solid #0d6efd;
+}
+
+.post-header .badge {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 50px;
+}
+
+.post-header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 1rem 0;
+}
+
+.post-header .text-muted {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* News Cards (index.html) */
+.news-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.news-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.news-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.news-card .card-body {
+    padding: 1.25rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.news-card .category-badge {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.news-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+    color: #212529;
+}
+
+.news-card .card-text {
+    font-size: 0.95rem;
+    color: #555;
+    flex-grow: 1;
+}
+
+.news-card .btn {
+    margin-top: auto;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+}
+
+/* Post Content (post_detail.html) */
+.post-content {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.post-content img {
+    max-height: 450px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    margin: 1.5rem 0;
+}
+
+.post-content .bg-light {
+    background-color: #f8f9fa !important;
+    padding: 1.5rem;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.post-content blockquote {
+    background: #e9f7ff;
+    border-left: 5px solid #0d6efd;
+    padding: 1.2rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+}
+
+.post-content .blockquote-footer {
+    color: #0d6efd;
+    font-weight: 500;
+}
+
+/* Back Button */
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 500;
+}
+
+/* Footer */
+.footer {
+    background-color: #212529;
+    color: #ddd;
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+    font-size: 0.95rem;
+}
+
+.footer a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.footer h5 {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer .list-unstyled {
+    padding-left: 0;
+}
+
+.footer .list-unstyled li {
+    margin-bottom: 0.5rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .post-header {
+        padding: 3rem 0 2rem;
+    }
+    .post-header h1 {
+        font-size: 1.8rem;
+    }
+    .news-card .card-img-top {
+        height: 180px;
+    }
+    .post-content {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+    .post-header h1 {
+        font-size: 1.6rem;
+    }
+    .news-card .card-title {
+        font-size: 1rem;
+    }
+}
